@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "367849337520",
+    "firebase_url": "https://cb-ticket-default-rtdb.firebaseio.com",
+    "project_id": "cb-ticket",
+    "storage_bucket": "cb-ticket.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:367849337520:android:fbd053aaa34def4c7d4175",
+        "android_client_info": {
+          "package_name": "com.mororra.cb_ticket"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCK18TqY7CF0RNIQOfKKg-c4NbADSB-gGo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
